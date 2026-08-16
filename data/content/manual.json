@@ -1,0 +1,45 @@
+{
+  "chapters": [
+    {
+      "id": 1,
+      "name": "产品简介",
+      "sort": 1,
+      "items": [
+        {
+          "id": 1,
+          "name": "一句话了解鉴微",
+          "description": "「鉴微」是一款面向审计人员的智能化辅助工具，以 Excel（VSTO 插件）形式运行。用一句话描述需求，即可自动完成数据清洗、凭证抽凭、现金流量表编制、询证函生成等重复性工作。",
+          "video_url": "",
+          "sort": 1
+        },
+        {
+          "id": 2,
+          "name": "如何获取安装包",
+          "description": "在首页「获取安装包」处展开即可看到网盘下载地址；下载后按说明书激活即可使用。如未显示地址，请联系管理员。",
+          "video_url": "",
+          "sort": 2
+        },
+        {
+          "id": 4,
+          "name": "如何拆分文件",
+          "description": "对数据进行查分\n",
+          "video_url": "www.baidu.com",
+          "sort": 3
+        },
+        {
+          "id": 5,
+          "name": "如何拆分文件",
+          "description": "对数据进行查分\n",
+          "video_url": "www.baidu.com",
+          "sort": 4
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "你好",
+      "sort": 2,
+      "items": []
+    }
+  ]
+}

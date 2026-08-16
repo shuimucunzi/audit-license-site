@@ -1,0 +1,5 @@
+# 部署到 Streamlit Community Cloud 前锁定版本，避免云端拉到新版导致不兼容。
+# 以下版本已在本地实测可正常运行（streamlit 1.61.1 / pandas 2.3.3 / numpy 2.5.2）。
+streamlit==1.61.1
+pandas==2.3.3
+numpy==2.5.2
