@@ -71,7 +71,7 @@ def page_home() -> None:
     # ── Hero：品牌 + Slogan + CTA ──
     hero(
         f"{config.SITE_NAME}",
-        "基于 AI 大模型的智能化审计作业辅助工具",
+        "基于 AI 大模型的智能化审计作业辅助工具2",
         pill="Excel · VSTO 智能审计插件",
     )
     st.markdown(
